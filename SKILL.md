@@ -48,6 +48,8 @@ Recommended when available:
 
 If any recommended input is missing, proceed but state the resulting inference limit. In particular, without the assignment brief, be cautious about calling a behavior `independent` rather than `scaffolded`.
 
+An assessment profile is required because it determines what the learner is being assessed for. Read [the profile contract](references/profile_contract.md) before assessment. If no usable profile is supplied, do not start construct assessment or infer a substitute profile. Ask for the minimum missing profile fields in one concise request.
+
 ---
 
 ## Workflow
@@ -310,5 +312,6 @@ Read these as needed:
 - [evidence model](references/evidence_model.md): modality selection and session-led triangulation.
 - [episode and attribution rules](references/episode_and_attribution_rules.md): episode segmentation, attribution, and opportunity.
 - [report contract](references/report_contract.md): source-linked assessment and triangulation reporting.
+- [profile contract](references/profile_contract.md): minimum information required from a profile or rubric.
 
 Load unit-specific scoring profiles from the actual task materials; no bundled profile is assumed.
