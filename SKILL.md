@@ -179,7 +179,7 @@ General admissibility:
 - Agent autonomously diagnoses/fixes/tests -> system-performance evidence, not learner regulation.
 - Teacher scaffold is followed correctly -> may support profile-defined knowledge application, but independence should be qualified.
 
-Before crediting learner planning, compare candidate prompts with the supplied assignment and starter templates. Record the learner's observable adaptation or evaluation beyond the scaffold. Copying a planning prompt alone does not establish M1.
+Before crediting learner planning, compare candidate prompts with the supplied assignment and starter templates. Record the learner's observable adaptation or evaluation beyond the scaffold. Copying a planning prompt alone does not establish a profile-defined planning or regulation construct.
 
 ### Phase 6 — Code opportunity
 
@@ -202,7 +202,7 @@ Never convert `no clear opportunity` into evidence of low ability.
 
 First qualitatively analyze session content and apply the profile's construct rules to establish provisional claims. Treat every profile construct as eligible, but establish each only where admissible evidence exists.
 
-For each supplementary output or reflection, qualitatively analyze its content before selecting constructs. Record which dimensions it can inform, source pointers, and why other dimensions lack an observation opportunity or adequate coverage. Do not infer suitability from the filename or force every modality to measure all constructs. Use the selection procedure in [evidence_model.md](evidence_model.md).
+For each supplementary output or reflection, qualitatively analyze its content before selecting constructs. Record which dimensions it can inform, source pointers, and why other dimensions lack an observation opportunity or adequate coverage. Do not infer suitability from the filename or force every modality to measure all constructs. Use the selection procedure in [the evidence model](references/evidence_model.md).
 
 For each construct, build **claims**, not just scores:
 
