@@ -235,7 +235,7 @@ If the assessment profile contains assignment scoring anchors:
 
 ### Phase 10 — Generate the personal analysis
 
-Use [report_contract.md](report_contract.md).
+Use [the report contract](references/report_contract.md).
 
 Required characteristics:
 
